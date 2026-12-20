@@ -1,0 +1,61 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#EB0028",
+  "headerImage": "",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "OxygenOS 14 Icons v1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A **OnePlus OxygenOS 14** square icon theme for **SnowBoard** (Rootful & Rootless).\n\n### Features\n- **Static Calendar & Clock Icons**: Disables both the Calendar date/day text overlay (`Info.plist`) and the Clock live hands/center dots (`Bundles/com.apple.springboard/`) so only the clean OxygenOS 14 icons display.\n- **38 Stock & Jailbreak App Icons**: Mapped with OnePlus system icons for Phone/Messages/Safari/Camera/Settings/Calculator/Calendar/Clock/Notes/Weather/Files/Contacts/Voice Memos/Compass/TV, plus closest OxygenOS/Google icons for remaining iOS stock apps.\n- **App Store kept stock** & **3rd-party apps untouched**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Dependency",
+          "text": "SnowBoard"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "zeroahmed"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code on GitHub",
+          "action": "https://github.com/zero-ahmed/OxygenOS14Icons"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Initial release extracted from OxygenOS 14 square icon pack.\n- Disabled Calendar date/day overlay and Clock live hands/center dot overlays.\n- Built for both **Rootless** (`iphoneos-arm64`) and **Rootful** (`iphoneos-arm`)."
+        }
+      ]
+    }
+  ]
+}

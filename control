@@ -1,0 +1,11 @@
+Package: com.zeroahmed.oxygenos14icons
+Name: OxygenOS 14 Icons
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: OnePlus OxygenOS 14 square icon theme for SnowBoard (Rootful & Rootless). Disables both Calendar date/day overlay and Clock live hands for clean static icons. App Store kept stock; 3rd-party apps left untouched.
+Maintainer: zeroahmed
+Author: zeroahmed
+Section: Themes
+Depends: com.spark.snowboard
+SileoDepiction: https://raw.githubusercontent.com/zero-ahmed/OxygenOS14Icons/main/depiction.json
+Depiction: https://github.com/zero-ahmed/OxygenOS14Icons
